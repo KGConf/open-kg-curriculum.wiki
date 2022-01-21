@@ -10,5 +10,5 @@ We are currently soliciting additional topics for the open curriclum!
 ## How do I open an Issue?
 * Please navigate to the [Issues tab](https://github.com/KGConf/open-kg-curriculum/issues) and click on the green, New Issue button that appears in the top right.
 
-![new-issue-button](./new-issue.png)
+![new-issue-button](./new-issue-button.png)
 
