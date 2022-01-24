@@ -1,5 +1,9 @@
 Welcome to the open-kg-curriculum wiki!
 
+# Organization
+* Please navigate [here]() for the full module list.
+* Please navigate [here]() for the modules organized by category
+
 # Contributing
 We are currently soliciting additional topics for the open curriclum!
 
