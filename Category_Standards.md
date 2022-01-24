@@ -1,0 +1,11 @@
+# Standards
+* [RDF](./RDF.md)
+* [RDFS](./RDFS.md)
+* [RDF Serializations](./RDF_Serializations.md)
+* [SPARQL](./SPARQL.md)
+* [SWRL](./SWRL.md)
+* [OWL](./OWL.md)
+* [Manchester Syntax](./Manchester_Syntax.md)
+* [SHACL](./SHACL.md)
+* [SOSA & SSN](./SOSA_&_SSN.md)
+* [PROV-O](./PROV-O.md)
