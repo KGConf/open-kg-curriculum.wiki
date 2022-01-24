@@ -2,17 +2,20 @@
 Summary Text.
 
 ## Details
-* Category: Methods
-* Module Prerequisites: RDFS, Protege or OWL or SHACL
-* Audience: Any
-* Level: Intermediate
-
+* Category: [Methods](./Methods.md)
+* Module Prerequisites: [RDFS](./RDFS.md), [Protege or OWL or SHACL](./Protege_or_OWL_or_SHACL.md)
+* Audience: [Any](./Any.md)
+* Level: [Intermediate](./Intermediate.md)
 
 ## Content
 Content text.
 
+## Related KGC Media
+* Workshop Example
+* Tutorial Example
+
 ## References
-\[1\] Reference example.
+[1] Reference example.
 
 ## Contributors
 * Cogan Shimizu

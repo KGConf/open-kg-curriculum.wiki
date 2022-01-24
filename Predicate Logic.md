@@ -2,17 +2,20 @@
 Summary Text.
 
 ## Details
-* Category: Foundational
-* Module Prerequisites: Propositional Logic, Datalog (r)
-* Audience: Student
-* Level: Begineer
-
+* Category: [Foundational](./Foundational.md)
+* Module Prerequisites: [Propositional Logic](./Propositional_Logic.md), [Datalog (r)](./Datalog_(r).md)
+* Audience: [Student](./Student.md)
+* Level: [Begineer](./Begineer.md)
 
 ## Content
 Content text.
 
+## Related KGC Media
+* Workshop Example
+* Tutorial Example
+
 ## References
-\[1\] Reference example.
+[1] Reference example.
 
 ## Contributors
 * Cogan Shimizu

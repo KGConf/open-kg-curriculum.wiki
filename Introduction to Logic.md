@@ -2,17 +2,20 @@
 Summary Text.
 
 ## Details
-* Category: Foundational
-* Module Prerequisites: None
-* Audience: Any
-* Level: Beginner
-
+* Category: [Foundational](./Foundational.md)
+* Module Prerequisites: [None](./None.md)
+* Audience: [Any](./Any.md)
+* Level: [Beginner](./Beginner.md)
 
 ## Content
 Content text.
 
+## Related KGC Media
+* Workshop Example
+* Tutorial Example
+
 ## References
-\[1\] Reference example.
+[1] Reference example.
 
 ## Contributors
 * Cogan Shimizu

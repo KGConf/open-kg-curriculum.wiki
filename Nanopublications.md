@@ -2,16 +2,20 @@
 Summary Text.
 
 ## Details
-* Category: Methods
-* Module Prerequisites: RDF*
-* Audience: Student, Developer
-* Level: Intermediate
+* Category: [Methods](./Methods.md)
+* Module Prerequisites: [RDF*](./RDF*.md)
+* Audience: [Student](./Student.md), [Developer](./Developer.md)
+* Level: [Intermediate](./Intermediate.md)
 
 ## Content
 Content text.
 
+## Related KGC Media
+* Workshop Example
+* Tutorial Example
+
 ## References
-\[1\] Reference example.
+[1] Reference example.
 
 ## Contributors
 * Cogan Shimizu

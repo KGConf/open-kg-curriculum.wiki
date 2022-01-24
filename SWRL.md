@@ -2,17 +2,20 @@
 Summary Text.
 
 ## Details
-* Category: Standards
-* Module Prerequisites: SPARQL
-* Audience: Student, Developer
-* Level: Intermediate
-
+* Category: [Standards](./Standards.md)
+* Module Prerequisites: [SPARQL](./SPARQL.md)
+* Audience: [Student](./Student.md), [Developer](./Developer.md)
+* Level: [Intermediate](./Intermediate.md)
 
 ## Content
 Content text.
 
+## Related KGC Media
+* Workshop Example
+* Tutorial Example
+
 ## References
-\[1\] Reference example.
+[1] Reference example.
 
 ## Contributors
 * Cogan Shimizu
