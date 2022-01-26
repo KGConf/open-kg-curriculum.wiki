@@ -1,2 +1,2 @@
 # History-Context
-* [History of the Semantic Web](./History_of_the_Semantic_Web.md)
+* [[History of the Semantic Web|History of the Semantic Web]]

@@ -1,8 +1,8 @@
 # Foundational
-* [Introduction to Logic](./Introduction_to_Logic.md)
-* [Propositional Logic](./Propositional_Logic.md)
-* [Datalog](./Datalog.md)
-* [Predicate Logic](./Predicate_Logic.md)
-* [Description Logic](./Description_Logic.md)
-* [Rules](./Rules.md)
-* [Introduction to Set Theory](./Introduction_to_Set_Theory.md)
+* [[Introduction to Logic|Introduction to Logic]]
+* [[Propositional Logic|Propositional Logic]]
+* [[Datalog|Datalog]]
+* [[Predicate Logic|Predicate Logic]]
+* [[Description Logic|Description Logic]]
+* [[Rules|Rules]]
+* [[Introduction to Set Theory|Introduction to Set Theory]]

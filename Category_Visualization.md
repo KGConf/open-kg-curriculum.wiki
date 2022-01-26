@@ -1,2 +1,2 @@
 # Visualization
-* [Survey of Visualization Tools](./Survey_of_Visualization_Tools.md)
+* [[Survey of Visualization Tools|Survey of Visualization Tools]]

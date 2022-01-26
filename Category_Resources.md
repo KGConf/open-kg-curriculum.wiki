@@ -1,4 +1,4 @@
 # Resources
-* [Schema.org](./Schema.org.md)
-* [SOSA & SSN](./SOSA_&_SSN.md)
-* [PROV-O](./PROV-O.md)
+* [[Schema.org|Schema.org]]
+* [[SOSA & SSN|SOSA & SSN]]
+* [[PROV-O|PROV-O]]

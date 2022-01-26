@@ -1,3 +1,3 @@
 # Query Language
-* [SPARQL](./SPARQL.md)
-* [GraphQL](./GraphQL.md)
+* [[SPARQL|SPARQL]]
+* [[GraphQL|GraphQL]]
