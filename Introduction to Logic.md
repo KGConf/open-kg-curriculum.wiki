@@ -2,7 +2,7 @@
 Summary Text.
 
 ## Details
-* Category: [[Foundational|Foundational]]
+* Category: [[Foundational|Category_Foundational]]
 * Module Prerequisites: None
 * Audience: [[Any|Any]]
 * Level: [[Beginner|Beginner]]

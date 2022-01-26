@@ -2,7 +2,7 @@
 Summary Text.
 
 ## Details
-* Category: [[Foundational|Foundational]]
+* Category: [[Foundational|Category_Foundational]]
 * Module Prerequisites: [[Propositional Logic|Propositional Logic]], [[Datalog (r)|Datalog (r)]]
 * Audience: [[Student|Student]]
 * Level: [[Begineer|Begineer]]

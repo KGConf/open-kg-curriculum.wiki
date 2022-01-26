@@ -2,7 +2,7 @@
 Summary Text.
 
 ## Details
-* Category: [[Survey|Survey]], [[Visualization|Visualization]], [[Technology|Technology]]
+* Category: [[Survey|Category_Survey]], [[Visualization|Category_Visualization]], [[Technology|Category_Technology]]
 * Module Prerequisites: [[Introduction to KE|Introduction to KE]]
 * Audience: [[Any|Any]]
 * Level: [[Intermediate|Intermediate]]

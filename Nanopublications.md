@@ -2,7 +2,7 @@
 Summary Text.
 
 ## Details
-* Category: [[Methods|Methods]]
+* Category: [[Methods|Category_Methods]]
 * Module Prerequisites: [[RDF*|RDF*]]
 * Audience: [[Student|Student]], [[Developer|Developer]]
 * Level: [[Intermediate|Intermediate]]

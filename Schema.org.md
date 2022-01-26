@@ -2,7 +2,7 @@
 Summary Text.
 
 ## Details
-* Category: [[Resources|Resources]]
+* Category: [[Resources|Category_Resources]]
 * Module Prerequisites: [[RDFS|RDFS]]
 * Audience: [[Student|Student]], [[Developer|Developer]]
 * Level: [[Beginner|Beginner]]

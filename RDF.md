@@ -2,7 +2,7 @@
 Summary Text.
 
 ## Details
-* Category: [[Standards|Standards]], [[Markup Languages|Markup Languages]]
+* Category: [[Standards|Category_Standards]], [[Markup Languages|Category_Markup Languages]]
 * Module Prerequisites: None
 * Content Prerequisites: [[XML|XML]]
 * Audience: [[Student|Student]], [[Developer|Developer]]

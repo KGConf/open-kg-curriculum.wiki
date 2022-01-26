@@ -2,7 +2,7 @@
 Summary Text.
 
 ## Details
-* Category: [[Survey|Survey]], [[Methods|Methods]]
+* Category: [[Survey|Category_Survey]], [[Methods|Category_Methods]]
 * Module Prerequisites: [[Introduction to KE|Introduction to KE]]
 * Audience: [[Any|Any]]
 * Level: [[Intermediate|Intermediate]]

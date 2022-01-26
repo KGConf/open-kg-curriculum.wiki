@@ -2,7 +2,7 @@
 Summary Text.
 
 ## Details
-* Category: [[Methods|Methods]]
+* Category: [[Methods|Category_Methods]]
 * Module Prerequisites: [[Introduction to Logic|Introduction to Logic]]
 * Audience: [[Any|Any]]
 * Level: [[Beginner|Beginner]]

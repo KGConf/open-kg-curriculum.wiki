@@ -2,7 +2,7 @@
 Summary Text.
 
 ## Details
-* Category: [[Survey|Survey]], [[Technology|Technology]]
+* Category: [[Survey|Category_Survey]], [[Technology|Category_Technology]]
 * Module Prerequisites: [[Deploying a KG|Deploying a KG]]
 * Audience: [[Any|Any]]
 * Level: [[Intermediate|Intermediate]]

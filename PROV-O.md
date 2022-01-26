@@ -2,7 +2,7 @@
 Summary Text.
 
 ## Details
-* Category: [[Standards|Standards]], [[Resources|Resources]]
+* Category: [[Standards|Category_Standards]], [[Resources|Category_Resources]]
 * Module Prerequisites: [[OWL|OWL]], [[Schema.org|Schema.org]]
 * Audience: [[Student|Student]], [[Developer|Developer]]
 * Level: [[Intermediate|Intermediate]]

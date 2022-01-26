@@ -2,7 +2,7 @@
 Summary Text.
 
 ## Details
-* Category: [[Standards|Standards]]
+* Category: [[Standards|Category_Standards]]
 * Module Prerequisites: [[RDF Serializations|RDF Serializations]], [[OWAxCWA|OWAxCWA]], [[Description Logic|Description Logic]]
 * Audience: [[Student|Student]], [[Developer|Developer]]
 * Level: [[Intermediate|Intermediate]]

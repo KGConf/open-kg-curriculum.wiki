@@ -2,7 +2,7 @@
 Summary Text.
 
 ## Details
-* Category: [[Standards|Standards]], [[Query Language|Query Language]]
+* Category: [[Standards|Category_Standards]], [[Query Language|Category_Query Language]]
 * Module Prerequisites: [[RDF Serializations|RDF Serializations]]
 * Audience: [[Student|Student]], [[Developer|Developer]]
 * Level: [[Beginner|Beginner]]

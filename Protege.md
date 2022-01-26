@@ -2,7 +2,7 @@
 Summary Text.
 
 ## Details
-* Category: [[Technology|Technology]]
+* Category: [[Technology|Category_Technology]]
 * Module Prerequisites: [[Manchester Syntax|Manchester Syntax]]
 * Audience: [[Student|Student]], [[Developer|Developer]]
 * Level: [[Intermediate|Intermediate]]

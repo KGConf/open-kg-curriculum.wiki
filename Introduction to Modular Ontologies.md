@@ -2,7 +2,7 @@
 Summary Text.
 
 ## Details
-* Category: [[Methods|Methods]]
+* Category: [[Methods|Category_Methods]]
 * Module Prerequisites: [[Introduction to KE|Introduction to KE]]
 * Audience: [[Any|Any]]
 * Level: [[Advanced|Advanced]]

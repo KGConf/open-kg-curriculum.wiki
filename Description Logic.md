@@ -2,7 +2,7 @@
 Summary Text.
 
 ## Details
-* Category: [[Foundational|Foundational]]
+* Category: [[Foundational|Category_Foundational]]
 * Module Prerequisites: [[Introduction to Predicate Logic|Introduction to Predicate Logic]]
 * Audience: [[Student|Student]]
 * Level: [[Advanced|Advanced]]

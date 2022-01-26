@@ -2,7 +2,7 @@
 Summary Text.
 
 ## Details
-* Category: [[Foundational|Foundational]]
+* Category: [[Foundational|Category_Foundational]]
 * Module Prerequisites: [[Predicate Logic|Predicate Logic]]
 * Audience: [[Student|Student]]
 * Level: [[Beginner|Beginner]]

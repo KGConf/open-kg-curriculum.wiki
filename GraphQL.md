@@ -2,7 +2,7 @@
 Summary Text.
 
 ## Details
-* Category: [[Query Language|Query Language]]
+* Category: [[Query Language|Category_Query Language]]
 * Module Prerequisites: [[Property Graphs|Property Graphs]]
 * Audience: [[Any|Any]]
 * Level: [[Intermediate|Intermediate]]
