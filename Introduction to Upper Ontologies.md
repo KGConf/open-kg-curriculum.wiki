@@ -2,10 +2,10 @@
 Summary Text.
 
 ## Details
-* Category: [Methods](./Methods.md)
-* Module Prerequisites: [Introduction to KE](./Introduction_to_KE.md)
-* Audience: [Any](./Any.md)
-* Level: [Advanced](./Advanced.md)
+* Category: [[Methods|Methods]]
+* Module Prerequisites: [[Introduction to KE|Introduction to KE]]
+* Audience: [[Any|Any]]
+* Level: [[Advanced|Advanced]]
 
 ## Content
 Content text.

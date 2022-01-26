@@ -2,10 +2,10 @@
 Summary Text.
 
 ## Details
-* Category: [Resources](./Resources.md)
-* Module Prerequisites: [RDFS](./RDFS.md)
-* Audience: [Student](./Student.md), [Developer](./Developer.md)
-* Level: [Beginner](./Beginner.md)
+* Category: [[Resources|Resources]]
+* Module Prerequisites: [[RDFS|RDFS]]
+* Audience: [[Student|Student]], [[Developer|Developer]]
+* Level: [[Beginner|Beginner]]
 
 ## Content
 Content text.

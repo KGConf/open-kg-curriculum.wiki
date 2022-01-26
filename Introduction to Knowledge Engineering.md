@@ -2,10 +2,10 @@
 Summary Text.
 
 ## Details
-* Category: [Methods](./Methods.md)
-* Module Prerequisites: [RDFS](./RDFS.md), [Protege or OWL or SHACL](./Protege_or_OWL_or_SHACL.md)
-* Audience: [Any](./Any.md)
-* Level: [Intermediate](./Intermediate.md)
+* Category: [[Methods|Methods]]
+* Module Prerequisites: [[RDFS|RDFS]], [[Protege or OWL or SHACL|Protege or OWL or SHACL]]
+* Audience: [[Any|Any]]
+* Level: [[Intermediate|Intermediate]]
 
 ## Content
 Content text.

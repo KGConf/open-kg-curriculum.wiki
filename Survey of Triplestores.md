@@ -2,10 +2,10 @@
 Summary Text.
 
 ## Details
-* Category: [Survey](./Survey.md), [Technology](./Technology.md)
-* Module Prerequisites: [Deploying a KG](./Deploying_a_KG.md)
-* Audience: [Any](./Any.md)
-* Level: [Intermediate](./Intermediate.md)
+* Category: [[Survey|Survey]], [[Technology|Technology]]
+* Module Prerequisites: [[Deploying a KG|Deploying a KG]]
+* Audience: [[Any|Any]]
+* Level: [[Intermediate|Intermediate]]
 
 ## Content
 Content text.

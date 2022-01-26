@@ -2,10 +2,10 @@
 Summary Text.
 
 ## Details
-* Category: [Methods](./Methods.md)
-* Module Prerequisites: [RDF*](./RDF*.md)
-* Audience: [Student](./Student.md), [Developer](./Developer.md)
-* Level: [Intermediate](./Intermediate.md)
+* Category: [[Methods|Methods]]
+* Module Prerequisites: [[RDF*|RDF*]]
+* Audience: [[Student|Student]], [[Developer|Developer]]
+* Level: [[Intermediate|Intermediate]]
 
 ## Content
 Content text.

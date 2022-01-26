@@ -2,10 +2,10 @@
 Summary Text.
 
 ## Details
-* Category: [Query Language](./Query_Language.md)
-* Module Prerequisites: [Property Graphs](./Property_Graphs.md)
-* Audience: [Any](./Any.md)
-* Level: [Intermediate](./Intermediate.md)
+* Category: [[Query Language|Query Language]]
+* Module Prerequisites: [[Property Graphs|Property Graphs]]
+* Audience: [[Any|Any]]
+* Level: [[Intermediate|Intermediate]]
 
 ## Content
 Content text.

@@ -2,10 +2,10 @@
 Summary Text.
 
 ## Details
-* Category: [Foundational](./Foundational.md)
-* Module Prerequisites: [None](./None.md)
-* Audience: [Any](./Any.md)
-* Level: [Beginner](./Beginner.md)
+* Category: [[Foundational|Foundational]]
+* Module Prerequisites: [[None|None]]
+* Audience: [[Any|Any]]
+* Level: [[Beginner|Beginner]]
 
 ## Content
 Content text.

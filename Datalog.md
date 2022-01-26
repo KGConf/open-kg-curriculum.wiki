@@ -2,10 +2,10 @@
 Summary Text.
 
 ## Details
-* Category: [Foundational](./Foundational.md)
-* Module Prerequisites: [Propositional Logic](./Propositional_Logic.md)
-* Audience: [Student](./Student.md)
-* Level: [Beginner](./Beginner.md)
+* Category: [[Foundational|Foundational]]
+* Module Prerequisites: [[Propositional Logic|Propositional Logic]]
+* Audience: [[Student|Student]]
+* Level: [[Beginner|Beginner]]
 
 ## Content
 Content text.

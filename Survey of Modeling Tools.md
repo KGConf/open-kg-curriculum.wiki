@@ -2,10 +2,10 @@
 Summary Text.
 
 ## Details
-* Category: [Survey](./Survey.md), [Technology](./Technology.md)
-* Module Prerequisites: [Introduction to KE](./Introduction_to_KE.md)
-* Audience: [Any](./Any.md)
-* Level: [Intermediate](./Intermediate.md)
+* Category: [[Survey|Survey]], [[Technology|Technology]]
+* Module Prerequisites: [[Introduction to KE|Introduction to KE]]
+* Audience: [[Any|Any]]
+* Level: [[Intermediate|Intermediate]]
 
 ## Content
 Content text.

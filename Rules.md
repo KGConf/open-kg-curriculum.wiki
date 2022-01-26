@@ -2,10 +2,10 @@
 Summary Text.
 
 ## Details
-* Category: [Foundational](./Foundational.md)
-* Module Prerequisites: [Predicate Logic](./Predicate_Logic.md)
-* Audience: [Student](./Student.md)
-* Level: [Beginner](./Beginner.md)
+* Category: [[Foundational|Foundational]]
+* Module Prerequisites: [[Predicate Logic|Predicate Logic]]
+* Audience: [[Student|Student]]
+* Level: [[Beginner|Beginner]]
 
 ## Content
 Content text.

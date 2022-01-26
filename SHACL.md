@@ -2,10 +2,10 @@
 Summary Text.
 
 ## Details
-* Category: [Standards](./Standards.md)
-* Module Prerequisites: [RDF serializations](./RDF_serializations.md)
-* Audience: [Student](./Student.md), [Developer](./Developer.md)
-* Level: [Intermediate](./Intermediate.md)
+* Category: [[Standards|Standards]]
+* Module Prerequisites: [[RDF serializations|RDF serializations]]
+* Audience: [[Student|Student]], [[Developer|Developer]]
+* Level: [[Intermediate|Intermediate]]
 
 ## Content
 Content text.

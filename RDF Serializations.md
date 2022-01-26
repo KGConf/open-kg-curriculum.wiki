@@ -2,10 +2,10 @@
 Summary Text.
 
 ## Details
-* Category: [Standards](./Standards.md), [Markup Languages](./Markup_Languages.md)
-* Module Prerequisites: [RDFS](./RDFS.md)
-* Audience: [Student](./Student.md), [Developer](./Developer.md)
-* Level: [Beginner](./Beginner.md)
+* Category: [[Standards|Standards]], [[Markup Languages|Markup Languages]]
+* Module Prerequisites: [[RDFS|RDFS]]
+* Audience: [[Student|Student]], [[Developer|Developer]]
+* Level: [[Beginner|Beginner]]
 
 ## Content
 Content text.

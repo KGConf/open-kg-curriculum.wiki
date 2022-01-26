@@ -2,10 +2,10 @@
 Summary Text.
 
 ## Details
-* Category: [Standards](./Standards.md)
-* Module Prerequisites: [RDF Serializations](./RDF_Serializations.md), [OWAxCWA](./OWAxCWA.md), [Description Logic](./Description_Logic.md)
-* Audience: [Student](./Student.md), [Developer](./Developer.md)
-* Level: [Intermediate](./Intermediate.md)
+* Category: [[Standards|Standards]]
+* Module Prerequisites: [[RDF Serializations|RDF Serializations]], [[OWAxCWA|OWAxCWA]], [[Description Logic|Description Logic]]
+* Audience: [[Student|Student]], [[Developer|Developer]]
+* Level: [[Intermediate|Intermediate]]
 
 ## Content
 Content text.

@@ -2,10 +2,10 @@
 Summary Text.
 
 ## Details
-* Category: [Markup Languages](./Markup_Languages.md)
-* Module Prerequisites: [RDF](./RDF.md)
-* Audience: [Student](./Student.md), [Developer](./Developer.md)
-* Level: [Beginner](./Beginner.md)
+* Category: [[Markup Languages|Markup Languages]]
+* Module Prerequisites: [[RDF|RDF]]
+* Audience: [[Student|Student]], [[Developer|Developer]]
+* Level: [[Beginner|Beginner]]
 
 ## Content
 Content text.

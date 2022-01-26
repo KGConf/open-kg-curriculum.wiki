@@ -2,11 +2,11 @@
 Summary Text.
 
 ## Details
-* Category: [Methods](./Methods.md), [Technology](./Technology.md)
-* Module Prerequisites: [None](./None.md)
-* Content Prerequisites: [Basic network admin](./Basic_network_admin.md)
-* Audience: [Student](./Student.md), [Developer](./Developer.md)
-* Level: [Intermediate](./Intermediate.md)
+* Category: [[Methods|Methods]], [[Technology|Technology]]
+* Module Prerequisites: [[None|None]]
+* Content Prerequisites: [[Basic network admin|Basic network admin]]
+* Audience: [[Student|Student]], [[Developer|Developer]]
+* Level: [[Intermediate|Intermediate]]
 
 ## Content
 Content text.

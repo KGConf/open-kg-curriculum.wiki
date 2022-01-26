@@ -2,10 +2,10 @@
 Summary Text.
 
 ## Details
-* Category: [Standards](./Standards.md)
-* Module Prerequisites: [SPARQL](./SPARQL.md)
-* Audience: [Student](./Student.md), [Developer](./Developer.md)
-* Level: [Intermediate](./Intermediate.md)
+* Category: [[Standards|Standards]]
+* Module Prerequisites: [[SPARQL|SPARQL]]
+* Audience: [[Student|Student]], [[Developer|Developer]]
+* Level: [[Intermediate|Intermediate]]
 
 ## Content
 Content text.

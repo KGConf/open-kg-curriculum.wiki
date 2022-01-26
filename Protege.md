@@ -2,10 +2,10 @@
 Summary Text.
 
 ## Details
-* Category: [Technology](./Technology.md)
-* Module Prerequisites: [Manchester Syntax](./Manchester_Syntax.md)
-* Audience: [Student](./Student.md), [Developer](./Developer.md)
-* Level: [Intermediate](./Intermediate.md)
+* Category: [[Technology|Technology]]
+* Module Prerequisites: [[Manchester Syntax|Manchester Syntax]]
+* Audience: [[Student|Student]], [[Developer|Developer]]
+* Level: [[Intermediate|Intermediate]]
 
 ## Content
 Content text.

@@ -2,10 +2,10 @@
 Summary Text.
 
 ## Details
-* Category: [History/Context](./History/Context.md)
-* Module Prerequisites: [None](./None.md)
-* Audience: [Any](./Any.md)
-* Level: [Beginner](./Beginner.md)
+* Category: [[History/Context|History/Context]]
+* Module Prerequisites: [[None|None]]
+* Audience: [[Any|Any]]
+* Level: [[Beginner|Beginner]]
 
 ## Content
 Content text.
