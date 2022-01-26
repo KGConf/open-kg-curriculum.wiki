@@ -3,7 +3,7 @@ Summary Text.
 
 ## Details
 * Category: [[History/Context|History/Context]]
-* Module Prerequisites: [[None|None]]
+* Module Prerequisites: None
 * Audience: [[Any|Any]]
 * Level: [[Beginner|Beginner]]
 

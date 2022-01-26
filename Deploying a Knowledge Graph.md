@@ -3,7 +3,7 @@ Summary Text.
 
 ## Details
 * Category: [[Methods|Methods]], [[Technology|Technology]]
-* Module Prerequisites: [[None|None]]
+* Module Prerequisites: None
 * Content Prerequisites: [[Basic network admin|Basic network admin]]
 * Audience: [[Student|Student]], [[Developer|Developer]]
 * Level: [[Intermediate|Intermediate]]
